@@ -3,9 +3,46 @@
   "uncompressed_bytes": 10967606373,
   "archives": [
     {
-      "name": "Beauty_and_Personal_Care.zip",
-      "bytes": 1751729603,
-      "sha256": "0771fc2d762e07d5e4cb488393234b9a96dc2381f670a286a90c8d4708c96014",
+      "name": "Beauty_and_Personal_Care.tar.zst",
+      "bytes": 1278667669,
+      "sha256": "eaf99da372ffd6e993a85ad2219abd63ac0f7e0c50e9f6e18f27692aae8090ae",
+      "parts": [
+        {
+          "name": "Beauty_and_Personal_Care.tar.zst.part01",
+          "bytes": 201326592,
+          "sha256": "6aca190dbd17c4feb257afe5c90defdbd6420c693638521a1b6e8b259da281c4"
+        },
+        {
+          "name": "Beauty_and_Personal_Care.tar.zst.part02",
+          "bytes": 201326592,
+          "sha256": "87b7b4c0465d7fe298beed1caab93b52e349ee415e33758b8036727194b5f338"
+        },
+        {
+          "name": "Beauty_and_Personal_Care.tar.zst.part03",
+          "bytes": 201326592,
+          "sha256": "3a9bc1d4249d4990f96c0dbd17028f43e9c6cc43c5e4f3f05ea4c4ac9fd07751"
+        },
+        {
+          "name": "Beauty_and_Personal_Care.tar.zst.part04",
+          "bytes": 201326592,
+          "sha256": "78500be0fcbbfb4b67636ca5db5234ffc076879262ac0b9c4dffe674b19e8e89"
+        },
+        {
+          "name": "Beauty_and_Personal_Care.tar.zst.part05",
+          "bytes": 201326592,
+          "sha256": "20ba209c3dee101e53b106314a0ba0772104690a3bc8668439622e5d320d0878"
+        },
+        {
+          "name": "Beauty_and_Personal_Care.tar.zst.part06",
+          "bytes": 201326592,
+          "sha256": "e69076e279af382eaea14b4fe00bcc8ffb0b4cfb2ac15cce04b6aca881bf380e"
+        },
+        {
+          "name": "Beauty_and_Personal_Care.tar.zst.part07",
+          "bytes": 70708117,
+          "sha256": "3064c30c702e35b0c22200c7c68a81feeea1fb5a2e9e1247e89d09a60d0d47b3"
+        }
+      ],
       "files": [
         {
           "path": "Beauty_and_Personal_Care/match_random.txt",
@@ -25,9 +62,31 @@
       ]
     },
     {
-      "name": "CDs_and_Vinyl.zip",
-      "bytes": 1117941046,
-      "sha256": "2cb3bf44eb02230736858604289d183bd51a560d6498048d93a46b5396a3ff31",
+      "name": "CDs_and_Vinyl.tar.zst",
+      "bytes": 803442478,
+      "sha256": "805903e842b5c55821056a0bf63fbd7b5cdb363f473a36924e8ef4ac7b4d20f5",
+      "parts": [
+        {
+          "name": "CDs_and_Vinyl.tar.zst.part01",
+          "bytes": 201326592,
+          "sha256": "9c70532fa4c9f1464d793f6d89da466b925b1b1d5f5ebaf944da716bcb3bc507"
+        },
+        {
+          "name": "CDs_and_Vinyl.tar.zst.part02",
+          "bytes": 201326592,
+          "sha256": "fe57c38c03c7beb75834b7ef6fa21d73e8af1cd676c1f82ed32c8de42dc2106a"
+        },
+        {
+          "name": "CDs_and_Vinyl.tar.zst.part03",
+          "bytes": 201326592,
+          "sha256": "c8331dd2d9615fe63f0acdc3b62b06b20444ce4ee1e331172e87a22360ec4088"
+        },
+        {
+          "name": "CDs_and_Vinyl.tar.zst.part04",
+          "bytes": 199462702,
+          "sha256": "9fa3ac96ac7aea63c27c05a394f27f39a4882790fc4abc401e26699e233ddfe1"
+        }
+      ],
       "files": [
         {
           "path": "CDs_and_Vinyl/match_random.txt",
@@ -47,9 +106,41 @@
       ]
     },
     {
-      "name": "Pet_Supplies.zip",
-      "bytes": 1511596675,
-      "sha256": "576be4e7f36315f22e5255c53f64a6a93e25bc7df382ee737786ee53ddd69167",
+      "name": "Pet_Supplies.tar.zst",
+      "bytes": 1102006524,
+      "sha256": "cce5429bbc61bd472fe5b547b7397f1e0200ecfcd86efb99099e19a5cf2ed13f",
+      "parts": [
+        {
+          "name": "Pet_Supplies.tar.zst.part01",
+          "bytes": 201326592,
+          "sha256": "a5999f61ae002071ea5c599208e9eefe750aa26cb1b411a6fd2d608af4c78242"
+        },
+        {
+          "name": "Pet_Supplies.tar.zst.part02",
+          "bytes": 201326592,
+          "sha256": "c9e6ed25f920b7faa83abfbb7987f49fc2e32a7d7e2ff29cf24c2defdff9e294"
+        },
+        {
+          "name": "Pet_Supplies.tar.zst.part03",
+          "bytes": 201326592,
+          "sha256": "f6ba0ea53773306e0ace2382ec0bf025265527c796580be7676b6b5b0c7ec378"
+        },
+        {
+          "name": "Pet_Supplies.tar.zst.part04",
+          "bytes": 201326592,
+          "sha256": "bfa776dc5f2fa924686fe2e2115ece00b4f4e1e81c9e9f3aa8133c547f30e402"
+        },
+        {
+          "name": "Pet_Supplies.tar.zst.part05",
+          "bytes": 201326592,
+          "sha256": "d08c04f6ef381919bacb01f57a4d011a84e9fe29d09d7ab92010754f3610bc92"
+        },
+        {
+          "name": "Pet_Supplies.tar.zst.part06",
+          "bytes": 95373564,
+          "sha256": "8e78a83c66128f54efce785743df5d7302bad0544873715b0515d38f12e00baf"
+        }
+      ],
       "files": [
         {
           "path": "Pet_Supplies/match_random.txt",
@@ -69,9 +160,21 @@
       ]
     },
     {
-      "name": "Software.zip",
-      "bytes": 439818504,
-      "sha256": "bb0976394ae7599f531390dd948db6ff737a627ffcf6a418408913545c46b1ff",
+      "name": "Software.tar.zst",
+      "bytes": 323469590,
+      "sha256": "a34d636e3828b1962c638ba269a5ee4fdb06147f76fad9a893a4f2ac29c91100",
+      "parts": [
+        {
+          "name": "Software.tar.zst.part01",
+          "bytes": 201326592,
+          "sha256": "bece99068ba4b174464b9ee992f8d16db58191ac2b05eff729caf0c46b043695"
+        },
+        {
+          "name": "Software.tar.zst.part02",
+          "bytes": 122142998,
+          "sha256": "e4763c1a58ccc14d4489f5e2a707761b7658d33b9dbc0bc996a7a32b968c404e"
+        }
+      ],
       "files": [
         {
           "path": "Software/match_random.txt",
