@@ -1,0 +1,94 @@
+{
+  "file_count": 12,
+  "uncompressed_bytes": 10967606373,
+  "archives": [
+    {
+      "name": "Beauty_and_Personal_Care.zip",
+      "bytes": 1751729603,
+      "sha256": "0771fc2d762e07d5e4cb488393234b9a96dc2381f670a286a90c8d4708c96014",
+      "files": [
+        {
+          "path": "Beauty_and_Personal_Care/match_random.txt",
+          "bytes": 2281864,
+          "sha256": "494a219d0e66ed6eecdf97fa0a5a6c8f6d831d6c77950462a14c6c55e6e66b03"
+        },
+        {
+          "path": "Beauty_and_Personal_Care/product.txt",
+          "bytes": 2993771672,
+          "sha256": "82d6cef2fdf04a80d41064ddd3b5b94a722658ed5f26f180834a0654fe785ff8"
+        },
+        {
+          "path": "Beauty_and_Personal_Care/user.txt",
+          "bytes": 1009672372,
+          "sha256": "dc43d19b9edd5b65b25dc65e5e57777b0c9122806f99e6bbb9d807590cd32dd8"
+        }
+      ]
+    },
+    {
+      "name": "CDs_and_Vinyl.zip",
+      "bytes": 1117941046,
+      "sha256": "2cb3bf44eb02230736858604289d183bd51a560d6498048d93a46b5396a3ff31",
+      "files": [
+        {
+          "path": "CDs_and_Vinyl/match_random.txt",
+          "bytes": 2035716,
+          "sha256": "e0d48ef96018828273b22401cc5b81c81b3c8a6223bcf29f387600fdcde1c4c4"
+        },
+        {
+          "path": "CDs_and_Vinyl/product.txt",
+          "bytes": 1154228686,
+          "sha256": "e268b20be451d0dee668de583920066dd3febe88c7e708497780e3b2b34c6d6c"
+        },
+        {
+          "path": "CDs_and_Vinyl/user.txt",
+          "bytes": 1402063967,
+          "sha256": "39e80569308151cd4466682600ea3c62243d913b0d250e084a67c2f2c3d1e62a"
+        }
+      ]
+    },
+    {
+      "name": "Pet_Supplies.zip",
+      "bytes": 1511596675,
+      "sha256": "576be4e7f36315f22e5255c53f64a6a93e25bc7df382ee737786ee53ddd69167",
+      "files": [
+        {
+          "path": "Pet_Supplies/match_random.txt",
+          "bytes": 1661890,
+          "sha256": "a9e6a0d716b4f1da99f9793a7fbb3e481e165f0f1263c3ba33c9fa7222a4453b"
+        },
+        {
+          "path": "Pet_Supplies/product.txt",
+          "bytes": 2658447089,
+          "sha256": "3964c65cca37a1cbf32e1951557d9b2838bab03a82619c13b76f1434caeb86bf"
+        },
+        {
+          "path": "Pet_Supplies/user.txt",
+          "bytes": 729671780,
+          "sha256": "cb5d9264630c4bc1409d1b6dd4b901184a4cdf60019a27918296851ad2321afc"
+        }
+      ]
+    },
+    {
+      "name": "Software.zip",
+      "bytes": 439818504,
+      "sha256": "bb0976394ae7599f531390dd948db6ff737a627ffcf6a418408913545c46b1ff",
+      "files": [
+        {
+          "path": "Software/match_random.txt",
+          "bytes": 457024,
+          "sha256": "d3a6f5e75cbecdbf558e5fbb151fc1f7e29a6a9f0c970a74cda7b4703efc758c"
+        },
+        {
+          "path": "Software/product.txt",
+          "bytes": 810973477,
+          "sha256": "fdddcabf98f22f37f0e603ede235d56e53b8cd8f34f115768fbda855f8b2dd71"
+        },
+        {
+          "path": "Software/user.txt",
+          "bytes": 202340836,
+          "sha256": "7f4e126e1cf70541982d50e082892169e22f799d0e2aac9ba83a7ddf27f735d2"
+        }
+      ]
+    }
+  ]
+}
